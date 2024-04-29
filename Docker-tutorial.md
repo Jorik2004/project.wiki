@@ -33,6 +33,12 @@ Hier zijn stapsgewijze instructies voor het installeren van Docker op verschille
 ### Linux:
 1. Om Docker te installeren voor Linux is het stappenplan ingewikkelder. ga naar [Docker-documentatie voor Linux](https://docs.docker.com/desktop/install/linux-install/) en volg de installatie instructies.
 
+***
+
+## Basiscommando's
+
+
+
 
 
 
