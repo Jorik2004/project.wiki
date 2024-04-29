@@ -36,6 +36,11 @@ Hier zijn stapsgewijze instructies voor het installeren van Docker op verschille
 ***
 
 ## Basiscommando's
+Zie hier enkele nuttige en belangrijke commando's voor Docker:
+
+* Docker run: Hiermee kun je een nieuwe container maken en starten op basis van een Docker-image.
+````Docker run````
+
 
 
 
