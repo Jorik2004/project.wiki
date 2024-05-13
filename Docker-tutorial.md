@@ -44,11 +44,19 @@ Zie hier enkele nuttige en belangrijke commando's voor Docker:
 * ````Docker build````: De opdracht docker build bouwt Docker images op van een Dockerfile en een "context". De context van een build is de set bestanden die zich in het opgegeven PATH of de opgegeven URL bevinden. 
 
 
-* ````Docker ps````: Word gebruikt om te kijken naar een lijst van containers die momenteel actief zijn.
+* ````Docker ps````: Docker ps word gebruikt om te kijken naar een lijst van containers die momenteel actief zijn.
 
 
 * ````Docker images````: De standaard docker images tonen alle afbeeldingen op het hoogste niveau, hun repository en tags, en hun grootte.
 Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfgebruik verminderen en het bouwen van Docker versnellen doordat elke stap in de cache kan worden opgeslagen. Deze tussenlagen worden standaard niet weergegeven.
+
+
+* ````Docker rm````: Docker rm verwijdert een gestopte container.
+
+
+* ````Docker stop````: Docker stop gaat ervoor zorgen dat de container stopt.
+
+
 
 
 
