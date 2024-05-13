@@ -78,9 +78,19 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 ## Dockerfile
 **Dockerfile** is een tekstbestand met een set instructies voor het maken van een Docker-image. **Docker-image** is een uitvoerbaar bestand met alles wat je nodig hebt om een bepaalde applicatie uit te voeren. Een Docker-image bevat de applicatiecode, runtime, besturingsbibliotheken, omgevings- en configuratiebestanden.
 
-Hier is een korte beschrijving van hoe Dockerfile werkt en hoe het wordt gebruikt om een Docker-image te maken: 
+
+
+Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt gebruikt om een Docker-image te maken: 
 1. kies je het basisimage, waarop je applicatie wordt uitgevoerd. Je kiest eenvoudig de container met het besturingssysteem dat je nodig hebt om je applicatie te draaien. Dit kan Ubuntu, Alpine of een andere Linux-distributie zijn, of het kan een speciaal basisimage zijn, het hangt allemaal af van de vereisten van je applicatie. 
-2. Voeg instructies toe om de software, bibliotheken en configuratie te installeren....
+
+2. Voeg instructies toe om de software, bibliotheken en configuratie te installeren
+
+3. Kopieer Applicatiecode: Na het kiezen van een basisimage en het installeren van de benodigde software en bibliotheken, moet u de applicatiecode in de Docker-image kopiëren. Dit gebeurt meestal met het COPY of ADD Dockerfile-commando, waarmee bestanden van uw lokale systeem naar de image kunnen worden gekopieerd.
+
+4. Expose Poorten : Als uw applicatie luistert naar specifieke netwerkpoorten, moet u de poorten mogelijk blootstellen, zodat het van buitenaf toegankelijk is. Dit wordt gedaan met het EXPOSE Dockerfile-commando.
+
+5. Definieer het Startcommando : Ten slotte moet u ook aangeven welk commando moet worden uitgevoerd wanneer een container wordt gestart op basis van de Docker-image. Dit wordt gedaan met het CMD of ENTRYPOINT Dockerfile-commando, afhankelijk van of u parameters wilt doorgeven.
+
 
       
 
