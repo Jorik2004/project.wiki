@@ -120,7 +120,9 @@ De **.** aan het einde van de opdracht **docker build** vertelt dat Docker naar 
 
 ***
 
+## Docker Compose
 
+In een notendop is **Docker Compose** een tool die het eenvoudig maakt om meerdere Docker-containers te beheren als één enkele applicatie. Het is perfect voor ontwikkelaars en systeembeheerders en stelt hen in staat om complexe applicaties te definiëren, bouwen en draaien met behulp van eenvoudige YAML-bestanden. Samenvattend is Docker Compose een handige component waarmee je snel en eenvoudig complexe applicaties kunt implementeren en beheren.
 
       
 
