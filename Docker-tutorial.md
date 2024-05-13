@@ -80,7 +80,7 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 
 
 
-Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt gebruikt om een Docker-image te maken: 
+Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt gebruikt om een **Docker-image** te maken: 
 1. kies je het basisimage, waarop je applicatie wordt uitgevoerd. Je kiest eenvoudig de container met het besturingssysteem dat je nodig hebt om je applicatie te draaien. Dit kan Ubuntu, Alpine of een andere Linux-distributie zijn, of het kan een speciaal basisimage zijn, het hangt allemaal af van de vereisten van je applicatie. 
 
 2. Voeg instructies toe om de software, bibliotheken en configuratie te installeren
