@@ -38,9 +38,11 @@ Hier zijn stapsgewijze instructies voor het installeren van Docker op verschille
 ## Basiscommando's
 Zie hier enkele nuttige en belangrijke commando's voor Docker:
 
-* Docker run: Hiermee kun je een nieuwe container maken en starten op basis van een Docker-image.
+* ````Docker run````: Hiermee kun je een nieuwe container maken en starten op basis van een Docker-image.
 ````Docker run````
-docker run -it --rm ubuntu /bin/bash
+
+* Docker build: De opdracht docker build bouwt Docker images op van een Dockerfile en een "context". De context van een build is de set bestanden die zich in het opgegeven PATH of de opgegeven URL bevinden. 
+
 
 
 
