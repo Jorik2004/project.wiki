@@ -57,6 +57,9 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 * ````Docker stop````: Docker stop gaat ervoor zorgen dat de container stopt.
 
 
+* ````Docker init````: Docker init is een hulpprogramma dat helpt bij de initialisatie van Docker-bronnen binnen een project. Het genereert automatisch dockerfiles, compose-bestanden en dockerignore-bestanden op basis van de aard van het project, waardoor de installatietijd en complexiteit die gepaard gaan met Docker-configuraties aanzienlijk worden verminderd.
+
+
 
 
 
