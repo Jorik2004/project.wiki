@@ -109,6 +109,18 @@ Controleer of het bestand **Dockerfile** geen bestandsextensie zoals **.txt** he
 
        docker build -t getting-started .
 
+Deze opdracht gebruikte het Dockerfile om een ​​nieuwe containerimage te bouwen. Het is je misschien opgevallen dat er veel "lagen" zijn gedownload. Dit komt omdat we de bouwer hebben opgedragen dat we wilden beginnen met de **node:18-alpine-afbeelding**. Maar omdat we dat niet op onze machine hadden, moest die afbeelding worden gedownload.
+
+Nadat de afbeelding was gedownload, hebben we deze in onze applicatie gekopieerd en **yarn** gebruikt om de afhankelijkheden van onze applicatie te installeren. De **CMD-richtlijn** specificeert de standaardopdracht die moet worden uitgevoerd bij het starten van een container vanuit deze afbeelding.
+
+Ten slotte markeert de vlag **-t** onze afbeelding. Beschouw dit eenvoudigweg als een voor mensen leesbare naam voor de uiteindelijke afbeelding. Omdat we de afbeelding **'getting-started'** hebben genoemd, kunnen we naar die afbeelding verwijzen wanneer we een container uitvoeren.
+
+De **.** aan het einde van de opdracht **docker build** vertelt dat Docker naar het **Dockerfile** in de huidige map moet zoeken.
+
+
+***
+
+
 
       
 
