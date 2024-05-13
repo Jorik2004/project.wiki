@@ -117,6 +117,13 @@ Ten slotte markeert de vlag **-t** onze afbeelding. Beschouw dit eenvoudigweg al
 
 De **.** aan het einde van de opdracht **docker build** vertelt dat Docker naar het **Dockerfile** in de huidige map moet zoeken.
 
+Nu we een afbeelding hebben, laten we de applicatie uitvoeren! Om dit te doen, gebruiken we de opdracht **docker run**
+
+3. Start uw container met behulp van de opdracht docker run en geef de naam op van de afbeelding die we zojuist hebben gemaakt.
+
+       docker run -dp 3000:3000 getting-started
+
+4. 
 
 ***
 
