@@ -52,6 +52,7 @@ Zie hier enkele nuttige en belangrijke commando's voor Docker:
 
 * ````Docker images````: De standaard docker images tonen alle afbeeldingen op het hoogste niveau, hun repository en tags, en hun grootte.
 Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfgebruik verminderen en het bouwen van Docker versnellen doordat elke stap in de cache kan worden opgeslagen. Deze tussenlagen worden standaard niet weergegeven.
+
       docker images
 
 
