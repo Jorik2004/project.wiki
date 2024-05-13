@@ -123,7 +123,9 @@ Nu we een afbeelding hebben, laten we de applicatie uitvoeren! Om dit te doen, g
 
        docker run -dp 3000:3000 getting-started
 
-4. 
+4. Open na een paar seconden uw webbrowser naar http://localhost:3000.
+![image](https://github.com/Jorik2004/project/assets/147053955/5125817e-dc38-4a66-ac36-c162dd53ba54)
+
 
 ***
 
