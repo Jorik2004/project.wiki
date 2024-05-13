@@ -99,7 +99,7 @@ Om de applicatie te bouwen, moeten we een **Dockerfile** gebruiken. Een Dockerfi
 
 
 
-      FROM node:18-alpine
+       FROM node:18-alpine
       
 
 
