@@ -102,9 +102,14 @@ Om de applicatie te bouwen, moeten we een **Dockerfile** gebruiken. Een Dockerfi
        COPY . .
        RUN yarn install --production
        CMD ["node", "src/index.js"]
-Controleer of het bestand Dockerfile geen bestandsextensie zoals .txt heeft. Sommige editors voegen deze bestandsextensie mogelijk automatisch toe en dit zou resulteren in een fout in de volgende stap.
 
-2. 
+Controleer of het bestand **Dockerfile** geen bestandsextensie zoals **.txt** heeft. Sommige editors voegen deze bestandsextensie mogelijk automatisch toe en dit zou resulteren in een fout in de volgende stap.
+
+2. Als je dit nog niet hebt gedaan, open dan een terminal en ga naar de app-map met het Dockerbestand. Bouw nu de containerimage met behulp van de opdracht docker build.
+
+       docker build -t getting-started .
+
+
       
 
 
