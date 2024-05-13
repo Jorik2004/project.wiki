@@ -39,14 +39,17 @@ Hier zijn stapsgewijze instructies voor het installeren van Docker op verschille
 Zie hier enkele nuttige en belangrijke commando's voor Docker:
 
 * ````Docker run````: Hiermee kun je een nieuwe container maken en starten op basis van een Docker-image.
+
       docker run
 
 
 * ````Docker build````: De opdracht docker build bouwt Docker images op van een Dockerfile en een "context". De context van een build is de set bestanden die zich in het opgegeven PATH of de opgegeven URL bevinden. 
+
       docker build
 
 
 * ````Docker ps````: Docker ps word gebruikt om te kijken naar een lijst van containers die momenteel actief zijn.
+
       docker ps
 
 
@@ -57,14 +60,17 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 
 
 * ````Docker rm````: Docker rm verwijdert een gestopte container.
+
       docker rm
 
 
 * ````Docker stop````: Docker stop gaat ervoor zorgen dat de container stopt.
+
       docker stop
 
 
 * ````Docker init````: Docker init is een hulpprogramma dat helpt bij de initialisatie van Docker-bronnen binnen een project. Het genereert automatisch dockerfiles, compose-bestanden en dockerignore-bestanden op basis van de aard van het project, waardoor de installatietijd en complexiteit die gepaard gaan met Docker-configuraties aanzienlijk worden verminderd.
+
       docker inint
 
 ***
