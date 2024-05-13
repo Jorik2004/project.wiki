@@ -123,7 +123,7 @@ Nu we een afbeelding hebben, laten we de applicatie uitvoeren! Om dit te doen, g
 
        docker run -dp 3000:3000 getting-started
 
-4. Open na een paar seconden uw webbrowser naar http://localhost:3000.
+4. Open na een paar seconden uw webbrowser naar http://localhost:3000 en u ziet uw applicaties!
 ![image](https://github.com/Jorik2004/project/assets/147053955/5125817e-dc38-4a66-ac36-c162dd53ba54)
 
 
@@ -133,6 +133,15 @@ Nu we een afbeelding hebben, laten we de applicatie uitvoeren! Om dit te doen, g
 
 In een notendop is **Docker Compose** een tool die het eenvoudig maakt om meerdere Docker-containers te beheren als één enkele applicatie. Het is perfect voor ontwikkelaars en systeembeheerders en stelt hen in staat om complexe applicaties te definiëren, bouwen en draaien met behulp van eenvoudige YAML-bestanden. Samenvattend is Docker Compose een handige component waarmee je snel en eenvoudig complexe applicaties kunt implementeren en beheren.
 
+### Docker Compose File maken
+
+1. Maak in de app-map een bestand met de naam docker-compose.yml (naast de bestanden Dockerfile en package.json).
+
+2. In het opstelbestand beginnen we met het definiëren van een lijst met services (of containers) die we willen uitvoeren als onderdeel van onze applicatie.
+
+       services:
+
+En nu beginnen we met het migreren van een service per keer naar de compose file.
       
 
 
