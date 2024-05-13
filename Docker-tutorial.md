@@ -61,7 +61,8 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 
 ***
 
-
+## Dockerfile
+Docker kan automatisch afbeeldingen bouwen door de instructies uit een Dockerbestand te lezen. Een Dockerfile is een tekstdocument dat alle opdrachten bevat die een gebruiker op de opdrachtregel kan gebruiken om een ​​afbeelding samen te stellen. Op deze pagina worden de opdrachten beschreven die u in een Dockerfile kunt gebruiken
 
 
 
