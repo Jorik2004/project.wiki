@@ -97,17 +97,12 @@ Om de applicatie te bouwen, moeten we een **Dockerfile** gebruiken. Een Dockerfi
 
 1. Maak een bestand met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud.
 
-
-
       FROM node:18-alpine
-
       WORKDIR /app
-
       COPY . .
-
       RUN yarn install --production
-
       CMD ["node", "src/index.js"]
+      
 
 
 
