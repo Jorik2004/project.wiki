@@ -91,6 +91,7 @@ Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt geb
 
 5. Definieer het Startcommando : Ten slotte moet u ook aangeven welk commando moet worden uitgevoerd wanneer een container wordt gestart op basis van de Docker-image. Dit wordt gedaan met het CMD of ENTRYPOINT Dockerfile-commando, afhankelijk van of u parameters wilt doorgeven.
 
+### Het bouwen van de container image van de app
 
       
 
