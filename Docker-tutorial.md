@@ -76,6 +76,7 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 ***
 
 ## Dockerfile
+### Wat is Dockerfile en hoe word het gebruikt voor docker images aan te maken?
 **Dockerfile** is een tekstbestand met een set instructies voor het maken van een Docker-image. **Docker-image** is een uitvoerbaar bestand met alles wat je nodig hebt om een bepaalde applicatie uit te voeren. Een Docker-image bevat de applicatiecode, runtime, besturingsbibliotheken, omgevings- en configuratiebestanden.
 
 
