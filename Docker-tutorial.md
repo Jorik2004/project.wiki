@@ -76,10 +76,10 @@ Docker-images hebben tussenlagen die de herbruikbaarheid vergroten, het schijfge
 ***
 
 ## Dockerfile
-Docker kan automatisch afbeeldingen bouwen door de instructies uit een Dockerbestand te lezen. Een Dockerfile is een tekstdocument dat alle opdrachten bevat die een gebruiker op de opdrachtregel kan gebruiken om een ​​afbeelding samen te stellen. Op deze pagina worden de opdrachten beschreven die u in een Dockerfile kunt gebruiken
+**Dockerfile** is een tekstbestand met een set instructies voor het maken van een Docker-image. Docker-image is een uitvoerbaar bestand met alles wat je nodig hebt om een bepaalde applicatie uit te voeren. Een Docker-image bevat de applicatiecode, runtime, besturingsbibliotheken, omgevings- en configuratiebestanden.
 
+Hier is een korte beschrijving van hoe Dockerfile werkt en hoe het wordt gebruikt om een Docker-image te maken: Eerst kies je het basisimage, waarop je applicatie wordt uitgevoerd. Je kiest eenvoudig de container met het besturingssysteem dat je nodig hebt om je applicatie te draaien. Dit kan Ubuntu, Alpine of een andere Linux-distributie zijn, of het kan een speciaal basisimage zijn, het hangt allemaal af van de vereisten van je applicatie. Voeg instructies toe om de software, bibliotheken en configuratie te installeren....
 
-      docker run
       
 
 
