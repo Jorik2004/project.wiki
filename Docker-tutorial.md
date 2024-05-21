@@ -239,6 +239,49 @@ Nu is het tijd om de MySQL-service te definiëren. De opdracht die we voor die c
            volumes:
              todo-mysql-data:
 
+3. Ten slotte hoeven we alleen de omgevingsvariabelen te specificeren.
+
+       services:
+         app:
+         mysql:
+           image: mysql:8.0
+           volumes:
+             - todo-mysql-data:/var/lib/mysql
+           environment: 
+             MYSQL_ROOT_PASSWORD: secret
+             MYSQL_DATABASE: todos
+
+           volumes:
+             todo-mysql-data:
+
+At this point, our complete docker-compose.yml should look like this:
+
+       services:
+         app:
+           image: node:18-alpine
+           command: sh -c "yarn install && yarn run dev"
+           ports:
+             - 3000:3000
+           working_dir: /app
+           volumes:
+             - ./:/app
+           environment:
+             MYSQL_HOST: mysql
+             MYSQL_USER: root
+             MYSQL_PASSWORD: secret
+             MYSQL_DB: todos
+
+          mysql:
+            image: mysql:8.0
+            volumes:
+              - todo-mysql-data:/var/lib/mysql
+            environment: 
+              MYSQL_ROOT_PASSWORD: secret
+             MYSQL_DATABASE: todos
+
+       volumes:
+         todo-mysql-data:
+
 
 
 
