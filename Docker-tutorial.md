@@ -155,6 +155,12 @@ Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te 
        -e MYSQL_DB=todos \
        node:18-alpine \
        sh -c "yarn install && yarn run dev"
+
+1. Laten we eerst de service-invoer en de afbeelding voor de container definiëren. We kunnen elke naam voor de service kiezen. De naam wordt automatisch een netwerkalias, wat handig zal zijn bij het definiëren van onze MySQL-service.
+
+       services:
+         app:
+           image: node:18-alpine
       
 
 
