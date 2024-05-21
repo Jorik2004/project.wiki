@@ -254,7 +254,7 @@ Nu is het tijd om de MySQL-service te definiëren. De opdracht die we voor die c
            volumes:
              todo-mysql-data:
 
-At this point, our complete docker-compose.yml should look like this:
+Op dit punt zou onze volledige docker-compose.yml er als volgt uit moeten zien:
 
        services:
          app:
@@ -281,6 +281,26 @@ At this point, our complete docker-compose.yml should look like this:
 
        volumes:
          todo-mysql-data:
+
+### Onze application stack uitvoeren
+
+Nu we ons docker-compose.yml-bestand hebben, kunnen we het opstarten!
+
+1. Zorg ervoor dat er geen andere exemplaren van de app/db eerst worden uitgevoerd (**docker ps** en **docker rm -f <ids>**).
+2. Start de application stack met de opdracht docker compose up. We voegen de flag -d toe om alles op de achtergrond uit te voeren.
+
+       docker compose up -d
+
+Wanneer we dit uitvoeren, zouden we de uitvoer als volgt moeten zien:
+       
+       [+] Running 3/3
+       ⠿ Network app_default    Created                                0.0s
+       ⠿ Container app-mysql-1  Started                                0.4s
+       ⠿ Container app-app-1    Started                                0.4s
+
+Je zult merken dat zowel het volume als het netwerk is gemaakt! Standaard maakt Docker Compose automatisch een netwerk specifiek voor de application stack (daarom hebben we er geen gedefinieerd in het opstelbestand).
+
+3. 
 
 
 
