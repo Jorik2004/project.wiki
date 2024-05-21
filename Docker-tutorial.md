@@ -147,14 +147,14 @@ En nu beginnen we met het migreren van een service per keer naar de compose file
 Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te definiëren.
 
        docker run -dp 3000:3000 \
-  -w /app -v "$(pwd):/app" \
-  --network todo-app \
-  -e MYSQL_HOST=mysql \
-  -e MYSQL_USER=root \
-  -e MYSQL_PASSWORD=secret \
-  -e MYSQL_DB=todos \
-  node:18-alpine \
-  sh -c "yarn install && yarn run dev"
+       -w /app -v "$(pwd):/app" \
+       --network todo-app \
+       -e MYSQL_HOST=mysql \
+       -e MYSQL_USER=root \
+       -e MYSQL_PASSWORD=secret \
+       -e MYSQL_DB=todos \
+       node:18-alpine \
+       sh -c "yarn install && yarn run dev"
       
 
 
