@@ -192,7 +192,40 @@ Een voordeel van Docker Compose-volumedefinities is dat we relatieve paden vanui
           volumes:
             - ./:/app
 
+5. Ten slotte moeten we de definities van environment variabelen migreren met behulp van de **environment** key.
 
+       services:
+         app:
+          image: node:18-alpine
+          command: sh -c "yarn install && yarn run dev"
+          ports:
+            - 3000:3000
+          working_dir: /app
+          volumes:
+            - ./:/app
+          environment:
+            MYSQL_HOST: mysql
+            MYSQL_USER: root
+            MYSQL_PASSWORD: secret
+            MYSQL_DB: todos
+
+### De MySQL-service definiëren
+
+Nu is het tijd om de MySQL-service te definiëren. De opdracht die we voor die container gebruikten was de volgende:
+
+       docker run -d \
+        --network todo-app --network-alias mysql \
+        -v todo-mysql-data:/var/lib/mysql \
+        -e MYSQL_ROOT_PASSWORD=secret \
+        -e MYSQL_DATABASE=todos \
+        mysql:8.0
+
+1. We zullen eerst de nieuwe service definiëren en deze **mysql** noemen, zodat deze automatisch de netwerkalias krijgt. We gaan door en specificeren ook de afbeelding die moet worden gebruikt.
+
+       services:
+         app:
+         mysql:
+           image: mysql:8.0
 
 
 
