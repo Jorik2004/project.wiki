@@ -313,6 +313,7 @@ De servicenaam wordt aan het begin van de regel weergegeven (vaak gekleurd) om b
 
 4. Op dit punt zou u uw app moeten kunnen openen en zien dat deze actief is.
 
+
 ### Onze app-stack bekijken in Docker Dashboard
 
 Als we naar het Docker Dashboard kijken, zien we dat er een app met de naam groep is. Dit is de "projectnaam" van Docker Compose en wordt gebruikt om de containers te groeperen. Standaard is de projectnaam eenvoudigweg de naam van de map waarin **docker-compose.yml** zich bevond.
@@ -325,6 +326,9 @@ Als je de app naar beneden draait, zie je de twee containers die we in het opste
 
 ### Het allemaal afbreken
 
+Als je klaar bent om alles af te breken, voer je eenvoudigweg **docker compose down** uit of klik je op de prullenbak op het Docker Dashboard voor de hele app. De containers stoppen en het netwerk wordt verwijderd.
+
+Eenmaal afgebroken, kun je overschakelen naar een ander project, **docker compose up** uitvoeren en klaar zijn om bij te dragen aan dat project!
 
 
 
