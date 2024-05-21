@@ -95,7 +95,7 @@ Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt geb
 ### Het bouwen van de container image van de app
 Om de applicatie te bouwen, moeten we een **Dockerfile** gebruiken. Een Dockerfile is eenvoudigweg een op tekst gebaseerd script met instructies dat wordt gebruikt om een ​​containerimage te maken. Als je eerder Dockerfiles hebt gemaakt, zie je mogelijk een paar fouten in het onderstaande Dockerfile. 
 
-1. Maak een bestand met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud.
+1. Maak een bestand aan in Visual Studio Code met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud.
 
        FROM node:18-alpine
        WORKDIR /app
