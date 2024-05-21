@@ -147,29 +147,50 @@ En nu beginnen we met het migreren van een service per keer naar de compose file
 Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te definiëren.
 
        docker run -dp 3000:3000 \
-       -w /app -v "$(pwd):/app" \
-       --network todo-app \
-       -e MYSQL_HOST=mysql \
-       -e MYSQL_USER=root \
-       -e MYSQL_PASSWORD=secret \
-       -e MYSQL_DB=todos \
-       node:18-alpine \
-       sh -c "yarn install && yarn run dev"
+        -w /app -v "$(pwd):/app" \
+        --network todo-app \
+        -e MYSQL_HOST=mysql \
+        -e MYSQL_USER=root \
+        -e MYSQL_PASSWORD=secret \
+        -e MYSQL_DB=todos \
+        node:18-alpine \
+        sh -c "yarn install && yarn run dev"
 
 1. Laten we eerst de service-invoer en de afbeelding voor de container definiëren. We kunnen elke naam voor de service kiezen. De naam wordt automatisch een netwerkalias, wat handig zal zijn bij het definiëren van onze MySQL-service.
 
        services:
-         **app:**
-          **image: node:18-alpine**
+         app:
+          image: node:18-alpine
 
 2. Normaal gesproken ziet u de opdracht dicht bij de afbeeldingsdefinitie, hoewel er geen vereisten zijn voor het bestellen. Dus laten we doorgaan en dat naar ons dossier verplaatsen. 
       
        services:
          app:
           image: node:18-alpine
-           **command: sh -c "yarn install && yarn run dev"**
+          command: sh -c "yarn install && yarn run dev"
 
 3. Laten we het -p 3000:3000-gedeelte van de opdracht migreren door de poorten voor de service te definiëren. We zullen hier de korte syntaxis gebruiken, maar er is ook een meer uitgebreide lange syntaxis beschikbaar.
+
+       services:
+         app:
+          image: node:18-alpine
+          command: sh -c "yarn install && yarn run dev"
+          ports:
+            - 3000:3000
+
+4. Vervolgens migreren we zowel de werkmap **(-w /app)** als de volumetoewijzing **(-v "$(pwd):/app")** met behulp van de **working_dir **en de **volume **definities. Volumes heeft ook een korte en lange syntaxis.
+
+Een voordeel van Docker Compose-volumedefinities is dat we relatieve paden vanuit de huidige map kunnen gebruiken.
+
+       services:
+         app:
+          image: node:18-alpine
+          command: sh -c "yarn install && yarn run dev"
+          ports:
+            - 3000:3000
+          working_dir: /app
+          volumes:
+            - ./:/app
 
 
 
