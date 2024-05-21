@@ -305,7 +305,7 @@ Je zult merken dat zowel het volume als het netwerk is gemaakt! Standaard maakt 
 Als u dat nog niet doet, ziet u uitvoer die er als volgt uitziet...
 
        mysql_1  | 2022-11-23T04:01:20.185015Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.0.31'  socket: 
-'/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+       '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
        app_1    | Connected to mysql db at host mysql
        app_1    | Listening on port 3000
 
