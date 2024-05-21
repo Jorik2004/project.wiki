@@ -309,6 +309,23 @@ Als u dat nog niet doet, ziet u uitvoer die er als volgt uitziet...
        app_1    | Connected to mysql db at host mysql
        app_1    | Listening on port 3000
 
+De servicenaam wordt aan het begin van de regel weergegeven (vaak gekleurd) om berichten beter te kunnen onderscheiden. Als u de logboeken voor een specifieke service wilt bekijken, kunt u de servicenaam toevoegen aan het einde van de logs-opdracht (bijvoorbeeld **docker compose logs -f app**).
+
+4. Op dit punt zou u uw app moeten kunnen openen en zien dat deze actief is.
+
+### Onze app-stack bekijken in Docker Dashboard
+
+Als we naar het Docker Dashboard kijken, zien we dat er een app met de naam groep is. Dit is de "projectnaam" van Docker Compose en wordt gebruikt om de containers te groeperen. Standaard is de projectnaam eenvoudigweg de naam van de map waarin **docker-compose.yml** zich bevond.
+
+![image](https://github.com/Jorik2004/project/assets/147053955/880e87a9-f1b0-47da-b84a-13d02d63b67d)
+
+Als je de app naar beneden draait, zie je de twee containers die we in het opstelbestand hebben gedefinieerd. De namen zijn ook iets beschrijvender, omdat ze het patroon volgen van **<projectnaam>_<servicenaam>_<replicanummer>**. Het is dus heel gemakkelijk om snel te zien welke container onze app is en welke container de mysql-database is
+
+![image](https://github.com/Jorik2004/project/assets/147053955/6a813e3a-ef4b-4c6b-a73d-2340a35bb793)
+
+### Het allemaal afbreken
+
+
 
 
 
