@@ -227,8 +227,17 @@ Nu is het tijd om de MySQL-service te definiëren. De opdracht die we voor die c
          mysql:
            image: mysql:8.0
 
+2. Vervolgens definiëren we de volumetoewijzing. Toen we de container uitvoerden met **docker run**, werd het genoemde volume automatisch gemaakt. Dat gebeurt echter niet als u met Compose werkt. We moeten het volume definiëren in de sectie **volumes** op het hoogste niveau en vervolgens het mountpoint opgeven in de serviceconfiguratie. Door eenvoudigweg alleen de volumenaam op te geven, worden de standaardopties gebruikt. Er zijn echter nog veel meer opties beschikbaar.
 
+       services:
+         app:
+         mysql:
+           image: mysql:8.0
+           volumes:
+             - todo-mysql-data:/var/lib/mysql
 
+           volumes:
+             todo-mysql-data:
 
 
 
