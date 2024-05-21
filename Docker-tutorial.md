@@ -300,7 +300,14 @@ Wanneer we dit uitvoeren, zouden we de uitvoer als volgt moeten zien:
 
 Je zult merken dat zowel het volume als het netwerk is gemaakt! Standaard maakt Docker Compose automatisch een netwerk specifiek voor de application stack (daarom hebben we er geen gedefinieerd in het opstelbestand).
 
-3. 
+3. Laten we de logboeken bekijken met behulp van de opdracht **docker compose logs -f**. U ziet de logboeken van elk van de services in één enkele stream worden weergegeven. Dit is ongelooflijk handig als u op timinggerelateerde problemen wilt letten. De flag **-f** "volgt" het logbestand en geeft u dus live uitvoer terwijl het wordt gegenereerd.
+
+Als u dat nog niet doet, ziet u uitvoer die er als volgt uitziet...
+
+       mysql_1  | 2022-11-23T04:01:20.185015Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.0.31'  socket: 
+'/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+       app_1    | Connected to mysql db at host mysql
+       app_1    | Listening on port 3000
 
 
 
