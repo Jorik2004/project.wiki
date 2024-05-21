@@ -159,9 +159,18 @@ Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te 
 1. Laten we eerst de service-invoer en de afbeelding voor de container definiëren. We kunnen elke naam voor de service kiezen. De naam wordt automatisch een netwerkalias, wat handig zal zijn bij het definiëren van onze MySQL-service.
 
        services:
-         app:
-           image: node:18-alpine
+         **app:**
+          **image: node:18-alpine**
+
+2. Normaal gesproken ziet u de opdracht dicht bij de afbeeldingsdefinitie, hoewel er geen vereisten zijn voor het bestellen. Dus laten we doorgaan en dat naar ons dossier verplaatsen. 
       
+       services:
+         app:
+          image: node:18-alpine
+           **command: sh -c "yarn install && yarn run dev"**
+
+3. Laten we het -p 3000:3000-gedeelte van de opdracht migreren door de poorten voor de service te definiëren. We zullen hier de korte syntaxis gebruiken, maar er is ook een meer uitgebreide lange syntaxis beschikbaar.
+
 
 
 
