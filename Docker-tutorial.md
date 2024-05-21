@@ -95,7 +95,7 @@ Hier is een korte beschrijving van hoe **Dockerfile** werkt en hoe het wordt geb
 ### Het bouwen van de container image van de app
 Om de applicatie te bouwen, moeten we een **Dockerfile** gebruiken. Een Dockerfile is eenvoudigweg een op tekst gebaseerd script met instructies dat wordt gebruikt om een ​​containerimage te maken. Als je eerder Dockerfiles hebt gemaakt, zie je mogelijk een paar fouten in het onderstaande Dockerfile. 
 
-1. Maak een bestand aan in Visual Studio Code met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud.
+1. Maak een bestand aan in Visual Studio Code met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud:
 
        FROM node:18-alpine
        WORKDIR /app
@@ -142,6 +142,19 @@ In een notendop is **Docker Compose** een tool die het eenvoudig maakt om meerde
        services:
 
 En nu beginnen we met het migreren van een service per keer naar de compose file.
+
+### De app-service definiëren
+Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te definiëren.
+
+       docker run -dp 3000:3000 \
+  -w /app -v "$(pwd):/app" \
+  --network todo-app \
+  -e MYSQL_HOST=mysql \
+  -e MYSQL_USER=root \
+  -e MYSQL_PASSWORD=secret \
+  -e MYSQL_DB=todos \
+  node:18-alpine \
+  sh -c "yarn install && yarn run dev"
       
 
 
