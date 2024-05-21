@@ -178,7 +178,7 @@ Ter herinnering: dit was de opdracht die we gebruikten om onze app-container te 
           ports:
             - 3000:3000
 
-4. Vervolgens migreren we zowel de werkmap **(-w /app)** als de volumetoewijzing **(-v "$(pwd):/app")** met behulp van de **working_dir** en de **volume ** definities. Volumes heeft ook een korte en lange syntaxis.
+4. Vervolgens migreren we zowel de werkmap **(-w /app)** als de volumetoewijzing **(-v "$(pwd):/app")** met behulp van de **working_dir** en de **volume** definities. Volumes heeft ook een korte en lange syntaxis.
 
 Een voordeel van Docker Compose-volumedefinities is dat we relatieve paden vanuit de huidige map kunnen gebruiken.
 
