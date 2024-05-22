@@ -17,7 +17,11 @@ Hier zijn enkele grote companies die Drupal gebruiken:
 ***
 
 ## Opstart-instructies
-Stap 1. sdfvsdvsd
+Stap 1. We gaan een nieuwe map maken voor ons Drupal project. Dit gaan we doen in een Terminal of in Powershell van windows met het volgende commando:
 
+       mkdir mijn-drupal-project
+       cd mijn-drupal-project
+
+Met het commando **mkdir** hebben we onze map aangemaakt en daarna hebben we de '**cd** mijn-drupal-project' gebruikt, dit zorgt ervoor dat we in deze map zitten en kunnen werken.
 
 
