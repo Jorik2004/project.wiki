@@ -106,6 +106,7 @@ Op YouTube vind je allerlei goede tutorials die je stapsgewijs goed kan volgen.
 Als alle bovenstaande stappen succesvol zijn gedaan kan u nu beginnen met uw pagina te maken, ook dit doen we weer stapsgewijs
 
 1. Links vanboven in u scherm klapt u '**Beheren**' open en klinkt u op '**Inhoud**'.
+
 ![image](https://github.com/Jorik2004/project/assets/147053955/306d8b7d-a971-4a3b-946a-5be5877587f6)
 
 
