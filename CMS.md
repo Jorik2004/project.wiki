@@ -94,10 +94,10 @@ Klik op 'Save and continue' en wacht tot de installatie is voltooid.
 Als je ergens vast zit of niet verder kan zijn dit handige bronnen die je kan uitproberen:
 
 * Drupal Documentatie:
-De officiële Drupal documentatie is een uitstekende bron voor hulp en richtlijnen. Bezoek Drupal.org.
+De officiële Drupal documentatie is een uitstekende bron voor hulp en richtlijnen. Bezoek [Drupal.org](https://www.drupal.org/).
 
 * Docker Documentatie:
-De officiële Docker documentatie biedt uitgebreide informatie over het gebruik van Docker en Docker Compose. Bezoek Docker Docs.
+De officiële Docker documentatie biedt uitgebreide informatie over het gebruik van Docker en Docker Compose. Bezoek [Docker Docs](https://docs.docker.com/guides/).
 
 * Youtube Tutorials:
 Zoek naar video-tutorials over het opzetten van Drupal met Docker voor visuele stapsgewijze handleidingen.
