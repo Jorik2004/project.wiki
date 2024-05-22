@@ -4,7 +4,15 @@ Voor deze opdracht heb ik gekozen voor Drupal als Content Management System. Dru
 
 
 ### Belangrijke concepten van Drupal
+1. Editor: Drupal maakt gebruik van een WYSIWYG-editor, dit houd in dat het een heel eenvoudige editor is en dat je zonder kennis van HTML makkelijk een site kan opbouwen. Deze editor noemt de CKEditor. 
 
+2. Achterliggende programmeertaal: Drupal is in zeer grote mate geschreven in PHP en maakt gebruik van de Symfony framework-componenten. Zijn templates en thema’s worden gehost op een Twig, een gestandaardiseerde templating engine . Een database abstractie laag stelt Drupal ook in staat gebruik te maken van databases zoals MySQL, MariaDB, PostgreSQL, en SQLite.
+
+3. Populaire websites die Drupal gebruiken: Drupal wordt wereldwijd gebruikt door verschillende groten companies vanwege het zo flexibel is.
+Hier zijn enkele grote companies die Drupal gebruiken:
+* Tesla: De website van de bekende elektrische autofabrikant.
+* The White House: De officiële website van de President van de Verenigde Staten.
+* NASA: De Amerikaanse ruimtevaartorganisatie.
 
 
 
