@@ -63,7 +63,21 @@ Met dit commando worde de benodigde Docker-images gedownload, het creëert de co
 De '**-d**' zorgt dat de containers in de achtergrond zullen draaien.
 
 ### Stap 4: Drupal-installatie voltooien
+1. Open een webbrowser en ga naar **http://localhost:8080**
+2. Volg de Drupal-installatie:
+* Selecteer taal: Kies uw gewenste taal en klik op 'Save and continue'.
+* Profiel selecteren: Kies '**Standard**' en klik op 'Save and continue'.
 
+Nu gaan we onze database configureren en zou u dit moeten zien:
+![image](https://github.com/Jorik2004/project/assets/147053955/64d0a4d7-20b9-427a-add1-9c7cce585c23)
+
+Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual Studio Code in de docker-compose.yml.
+Database type: MySQL, MariaDB, Percona Server, of equivalent
+Database name: drupal
+Database username: drupal
+Database password: drupal
+Database host: db
+Klik op "Save and continue" en wacht tot de installatie is voltooid.
 
 
 
