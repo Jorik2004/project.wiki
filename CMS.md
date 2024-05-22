@@ -79,8 +79,8 @@ Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual 
 
 Vergeet niet bij **uitgebreide opties** de Database host te veranderen
 * Database host: db
-
 Klik op 'Save and continue' en wacht tot de installatie is voltooid.
+
 
 3. Website instellen
 * Naam van de website: Vul de naam van je website in.
