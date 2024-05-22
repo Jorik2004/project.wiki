@@ -127,6 +127,9 @@ Hier kan u de **titel** en **inhoud** toevoegen van u pagina. Eenmaal dat is ged
 Onze pagina is gemaakt met onze titel en inhoud! Zie hier mijn voorbeeld van het eindresultaat van mijn volledige cv. 
 
 ![image](https://github.com/Jorik2004/project/assets/147053955/2990726b-cf3f-4491-a678-416031f08da7)
+![image](https://github.com/Jorik2004/project/assets/147053955/9186b948-5c98-4b2b-af15-2b161616ef7b)
+![image](https://github.com/Jorik2004/project/assets/147053955/7aef1a8b-10ce-4dd5-9b98-a9ea8714b805)
+
 
 
 
