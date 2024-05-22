@@ -76,6 +76,7 @@ Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual 
 * Database name: drupal
 * Database username: drupal
 * Database password: drupal
+
 Vergeet niet bij **uitgebreide opties** de Database host te veranderen
 * Database host: db
 Klik op "Save and continue" en wacht tot de installatie is voltooid.
