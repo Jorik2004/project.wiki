@@ -105,10 +105,29 @@ Op YouTube vind je allerlei goede tutorials die je stapsgewijs goed kan volgen.
 ## Jouw cv pagina
 Als alle bovenstaande stappen succesvol zijn gedaan kan u nu beginnen met uw pagina te maken, ook dit doen we weer stapsgewijs
 
-1. Links vanboven in u scherm klapt u '**Beheren**' open en klinkt u op '**Inhoud**'.
+### Stap 1: Inhoud
+Links vanboven in u scherm klapt u '**Beheren**' open en klinkt u op '**Inhoud**'.
 
 ![image](https://github.com/Jorik2004/project/assets/147053955/306d8b7d-a971-4a3b-946a-5be5877587f6)
 
+### Stap 2: Inhoud toevoegen
+Vervolgens klik u op '**Inhoud toevoegen**'
+
+![image](https://github.com/Jorik2004/project/assets/147053955/ca0eb960-5b43-43ab-bcbe-f9380b6b1de2)
+
+### Stap 3: Artikel of eenvoudige pagina
+U kan hier kiezen wat het beste voor u is. Artikel is uitgebreider, maar voor de cv gaan we voor "**Eenvoudige pagina**".
+
+### Stap 4: Inhoud toevoegen
+Hier kan u de **titel** en **inhoud** toevoegen van u pagina. Eenmaal dat is gedaan klikt u op '**Opslaan**'
+
+![image](https://github.com/Jorik2004/project/assets/147053955/3c7fe3be-298a-487a-b40d-582bbfc07699)
+
+### Stap 5: Het eindresultaat
+Onze pagina is gemaakt met onze titel en inhoud! Zie hier mijn voorbeeld van het eindresultaat van mijn volledige cv. 
+
+![image](https://github.com/Jorik2004/project/assets/147053955/df8f5519-1854-4b04-9293-56f55811d1cd)
+![image](https://github.com/Jorik2004/project/assets/147053955/d87814ca-ef9a-444f-91e2-c61ac3350aa4)
 
 
 
