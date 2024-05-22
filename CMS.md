@@ -126,8 +126,8 @@ Hier kan u de **titel** en **inhoud** toevoegen van u pagina. Eenmaal dat is ged
 ### Stap 5: Het eindresultaat
 Onze pagina is gemaakt met onze titel en inhoud! Zie hier mijn voorbeeld van het eindresultaat van mijn volledige cv. 
 
-![image](https://github.com/Jorik2004/project/assets/147053955/df8f5519-1854-4b04-9293-56f55811d1cd)
-![image](https://github.com/Jorik2004/project/assets/147053955/d87814ca-ef9a-444f-91e2-c61ac3350aa4)
+![image](https://github.com/Jorik2004/project/assets/147053955/2990726b-cf3f-4491-a678-416031f08da7)
+
 
 
 
