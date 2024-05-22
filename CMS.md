@@ -103,7 +103,9 @@ De officiële Docker documentatie biedt uitstekende uitleg over alles van Docker
 Op Youtube vind je allerlei goede tutorials die je stapsgewijs goed kan volgen.
 
 ## Jouw cv pagina
+Als alle bovestaande stappen succesvol zijn gedaan kan u nu beginnen met uw pagina te maken, ook dit doen we weer stapsgewijs
 
+1. Links vanboven in u scherm klapt u '**Beheren**' open en klinkt u onder 'Beheren' op '**Inhoud**'
 
 
 
