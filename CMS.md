@@ -26,7 +26,7 @@ We gaan een nieuwe map maken voor ons Drupal project. Dit gaan we doen in een Te
 Met het commando **mkdir** hebben we onze map aangemaakt en daarna hebben we de '**cd** mijn-drupal-project' gebruikt, dit zorgt ervoor dat we in deze map zitten en kunnen werken.
 
 ### Stap 2: File aanmaken 
-We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een 'New File' aanmaken en dit noemt u '**docker-compose.yml**'. In dit bestand plakt u de volgende code:
+We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een '**New File**' aanmaken en dit noemt u '**docker-compose.yml**'. In dit bestand plakt u de volgende code:
 
        version: '3.1'
 
@@ -53,6 +53,18 @@ We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, 
        volumes:
         drupal-data:
         db-data:
+
+### Stap 3: Docker Compose starten
+We gaan de Drupal en databasecontainers starten met **Docker Compose**:
+
+       docker-compose up -d
+
+Met dit commando worde de benodigde Docker-images gedownload, het creëert de containers en start ze in de achtergrond.
+De '**-d**' zorgt dat de containers in de achtergrond zullen draaien.
+
+### Stap 4: Drupal-installatie voltooien
+
+
 
 
 
