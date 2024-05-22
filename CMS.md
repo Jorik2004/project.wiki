@@ -72,11 +72,12 @@ Nu gaan we onze database configureren en zou u dit moeten zien:
 ![image](https://github.com/Jorik2004/project/assets/147053955/1a2ca076-ab8f-418e-9750-57072c3a0b1a)
 
 Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual Studio Code in de docker-compose.yml.
-Database type: MySQL, MariaDB, Percona Server, of equivalent
-Database name: drupal
-Database username: drupal
-Database password: drupal
-Database host: db
+* Database type: MySQL, MariaDB, Percona Server, of equivalent
+* Database name: drupal
+* Database username: drupal
+* Database password: drupal
+Vergeet niet bij **uitgebreide opties** de Database host te veranderen
+* Database host: db
 Klik op "Save and continue" en wacht tot de installatie is voltooid.
 
 
