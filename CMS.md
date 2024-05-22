@@ -69,7 +69,7 @@ De '**-d**' zorgt dat de containers in de achtergrond zullen draaien.
 * Profiel selecteren: Kies '**Standard**' en klik op 'Save and continue'.
 
 Nu gaan we onze database configureren en zou u dit moeten zien:
-![image](https://github.com/Jorik2004/project/assets/147053955/1b577013-13dc-42fa-97c8-42d30eae6422)
+![image](https://github.com/Jorik2004/project/assets/147053955/1a2ca076-ab8f-418e-9750-57072c3a0b1a)
 
 Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual Studio Code in de docker-compose.yml.
 Database type: MySQL, MariaDB, Percona Server, of equivalent
