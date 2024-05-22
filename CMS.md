@@ -17,13 +17,13 @@ Hier zijn enkele grote companies die Drupal gebruiken:
 ***
 
 ## Opstart-instructies
-Stap 1: We gaan een nieuwe map maken voor ons Drupal project. Dit gaan we doen in een Terminal of in Powershell van windows met het volgende commando:
+### Stap 1: We gaan een nieuwe map maken voor ons Drupal project. Dit gaan we doen in een Terminal of in Powershell van windows met het volgende commando:
 
        mkdir mijn-drupal-project
        cd mijn-drupal-project
 
 Met het commando **mkdir** hebben we onze map aangemaakt en daarna hebben we de '**cd** mijn-drupal-project' gebruikt, dit zorgt ervoor dat we in deze map zitten en kunnen werken.
 
-Stap 2: We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een 'New File' aanmaken en dit noemt u '**docker-compose.yml**'.
+### Stap 2: We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een 'New File' aanmaken en dit noemt u '**docker-compose.yml**'.
 
 
