@@ -82,6 +82,14 @@ Vergeet niet bij **uitgebreide opties** de Database host te veranderen
 
 Klik op 'Save and continue' en wacht tot de installatie is voltooid.
 
+3. Website instellen
+* Naam van de website: Vul de naam van je website in.
+* E-mailadres website: Geef een geldig e-mailadres in.
+* Onderhoudsaccount: Maak een gebruikersnaam, wachtwoord en e-mailadres aan voor de beheerder (admin).
+* Landinstellingen: Kies je land en tijdzone.
+* Update-meldingen: Schakel update meldingen aan of uit (eigen keus).
+* Klik op "Opslaan en doorgaan".
+
 
 
 
