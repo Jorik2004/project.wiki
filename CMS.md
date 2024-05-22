@@ -80,7 +80,7 @@ Vul de volgende gegevens in deze velden. Deze gegevens staan ook in onze Visual 
 Vergeet niet bij **uitgebreide opties** de Database host te veranderen
 * Database host: db
 Klik op 'Save and continue' en wacht tot de installatie is voltooid.
-`gbdtnbdtn`
+
 
 3. Website instellen
 * Naam van de website: Vul de naam van je website in.
@@ -89,6 +89,18 @@ Klik op 'Save and continue' en wacht tot de installatie is voltooid.
 * Landinstellingen: Kies je land en tijdzone.
 * Update-meldingen: Schakel update meldingen aan of uit (eigen keus).
 * Klik op "Opslaan en doorgaan".
+
+### Hulpbronnen
+Als je ergens vast zit of niet verder kan zijn dit handige bronnen die je kan uitproberen:
+
+* Drupal Documentatie:
+De officiële Drupal documentatie is een uitstekende bron voor hulp en richtlijnen. Bezoek Drupal.org.
+
+* Docker Documentatie:
+De officiële Docker documentatie biedt uitgebreide informatie over het gebruik van Docker en Docker Compose. Bezoek Docker Docs.
+
+* Youtube Tutorials:
+Zoek naar video-tutorials over het opzetten van Drupal met Docker voor visuele stapsgewijze handleidingen.
 
 
 
