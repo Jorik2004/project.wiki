@@ -14,5 +14,10 @@ Hier zijn enkele grote companies die Drupal gebruiken:
 * The White House: De officiële website van de President van de Verenigde Staten.
 * NASA: De Amerikaanse ruimtevaartorganisatie.
 
+***
+
+## Opstart-instructies
+Stap 1. sdfvsdvsd
+
 
 
