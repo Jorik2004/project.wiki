@@ -26,6 +26,33 @@ We gaan een nieuwe map maken voor ons Drupal project. Dit gaan we doen in een Te
 Met het commando **mkdir** hebben we onze map aangemaakt en daarna hebben we de '**cd** mijn-drupal-project' gebruikt, dit zorgt ervoor dat we in deze map zitten en kunnen werken.
 
 ### Stap 2: File aanmaken 
-We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een 'New File' aanmaken en dit noemt u '**docker-compose.yml**'.
+We gaan deze map die we net hebben aangemaakt openen in **Visual Studio Code**, eens je het project hebt geopend gaat u een 'New File' aanmaken en dit noemt u '**docker-compose.yml**'. In dit bestand plakt u de volgende code:
+
+       version: '3.1'
+
+       services:
+        drupal:
+         image: drupal:latest
+         ports:
+           - 8080:80
+         volumes:
+           - drupal-data:/var/www/html
+         depends_on:
+           - db
+
+       db:
+         image: mariadb:latest
+         environment:
+           MYSQL_ROOT_PASSWORD: root
+           MYSQL_DATABASE: drupal
+           MYSQL_USER: drupal
+           MYSQL_PASSWORD: drupal
+         volumes:
+           - db-data:/var/lib/mysql
+
+       volumes:
+        drupal-data:
+        db-data:
+
 
 
