@@ -23,3 +23,12 @@ De MongoDB werd ontwikkeld en uitgegeven door 10gen, dat na een tijdje werd hern
 * 2014: MongoDB Inc. gaat naar de beurs.
 * 2016: MongoDB 3.4 introduceert onder andere faceted search en nieuwe aggregation features.
 * 2019: MongoDB 4.2 wordt uitgebracht met transaction support op meerdere documenten.
+
+## Opzetten van een MongoDB 
+### Stap 1: We gaan een map aanmaken via onze terminal of via Powershell windows met het volgende commando:
+       mkdir my-mongo-project
+       cd my-mongo-project
+Via het cd commando zorgen we ervoor dat we in deze map werken.
+
+### Stap 2: 
+
