@@ -8,3 +8,18 @@ Naar NoSQL-databases wordt afwisselend verwezen met 'niet-relationeel', 'NoSQL-d
 * Key-Value stores: Slaan gegevens op als sleutel-waarde paren.
 * Kolom-georiënteerde databases: Slaan gegevens op in kolommen in plaats van rijen.
 * Grafendatabases: Optimaliseren de opslag van en toegang tot gegevens in grafstructuren.
+
+### Waarvoor wordt MongoDB gebruikt?
+* Web- en mobiele applicaties: Flexibiliteit en schaalbaarheid maken het ideaal voor het opslaan van gegevens die snel veranderen.
+* Content Management Systems: Ondersteuning voor gevarieerde en ongestructureerde gegevens.
+* IoT en big data: Geschikt voor het opslaan en verwerken van grote hoeveelheden ongestructureerde data.
+* Real-time analytics: Mogelijkheid om snel grote hoeveelheden gegevens te verwerken.
+
+### Historie van MongoDB
+De MongoDB werd ontwikkeld en uitgegeven door 10gen, dat na een tijdje werd hernoemd  naar MongoDB Inc. Het had voor het eerst uitgebracht in februari 2009, en de naam is afgeleid van “humongous”, dat “gigantisch” of iets gigantisch in grootte of eigenschap betekent. Het geeft aan dat het het databasemanagementsysteem in staat is om grotere hoeveelheden cijfers erin op te slaan. Enkele feiten van MongoDB:
+* 2007: 10gen wordt opgericht.
+* 2009: Eerste publieke release van MongoDB.
+* 2013: MongoDB 2.4 wordt uitgebracht met ondersteuning voor sharding en geavanceerde beveiliging.
+* 2014: MongoDB Inc. gaat naar de beurs.
+* 2016: MongoDB 3.4 introduceert onder andere faceted search en nieuwe aggregation features.
+* 2019: MongoDB 4.2 wordt uitgebracht met transaction support op meerdere documenten.
