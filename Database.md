@@ -1,4 +1,3 @@
 ## Inleiding MongoDB
 ### Wat is MongoDB?
-MongoDB is een open-source, document-georiënteerde **NoSQL-database**. In tegenstelling tot traditionele relationele databases, slaat MongoDB gegevens op in flexibele, JSON-achtige documenten, wat het gemakkelijker maakt om gegevens te structureren, te schalen en te bevragen.
-
+MongoDB is een documentgeoriënteerd databaseprogramma dat op meerdere platforms werkt, waarvan de sourcecode beschikbaar is en dat onder de NoSQL-databases valt. Het maakt gebruik van JSON-achtige documenten met optionele schema's en het wordt ontwikkeld door MongoDB
