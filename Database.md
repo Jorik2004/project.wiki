@@ -71,6 +71,9 @@ We gaan nu de MongoDB opstarten met het volgende commando:
 
 Dit zal MongoDB starten in een Docker-container.
 
+![image](https://github.com/Jorik2004/project/assets/147053955/7b010e09-15e0-410c-a27a-aed6aaa3d0e6)
+
+
 ### Stap 4: MongoDB afsluiten
 Als u de MongoDB zou willen afsluiten gebruiken we simpel weg het volgende commando:
 
