@@ -1,6 +1,6 @@
 ## Welkom op mijn Github Wiki!
-### De tutorials:
-Hier vind je alle tutorials van mijn wiki.
+### De tutorials
+Hier vind je alle tutorials van mijn wiki:
 * [Docker](https://github.com/Jorik2004/project/wiki/Docker)
 * [CMS](https://github.com/Jorik2004/project/wiki/CMS)
 * [Database](https://github.com/Jorik2004/project/wiki/Database)
