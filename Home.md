@@ -6,3 +6,5 @@ Hier vind je alle tutorials van mijn wiki:
 * [Database](https://github.com/Jorik2004/project/wiki/Database): Informatie en het opzetten van een MongoDB in Docker.
 * [Ci Cd](https://github.com/Jorik2004/project/wiki/Ci---Cd)
 
+Bedankt voor het bezoeken van mijn GitHub Wiki.
+
