@@ -12,8 +12,7 @@ Naar NoSQL-databases wordt afwisselend verwezen met 'niet-relationeel', 'NoSQL-d
 * Kolom-georiënteerde databases: Slaan gegevens op in kolommen in plaats van rijen.
 * Grafendatabases: Optimaliseren de opslag van en toegang tot gegevens in grafstructuren.
 
-![output-onlinepngtools](https://github.com/Jorik2004/project/assets/147053955/acdb3eed-055f-4c7c-b403-91da64dbf8a5)
-
+![image](https://github.com/Jorik2004/project/assets/147053955/87e49e84-2add-4c54-8d82-4fd4526d0e5c)
 
 ### Waarvoor wordt MongoDB gebruikt?
 * Web- en mobiele applicaties: Flexibiliteit en schaalbaarheid maken het ideaal voor het opslaan van gegevens die snel veranderen.
