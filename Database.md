@@ -80,6 +80,7 @@ Als u de MongoDB zou willen afsluiten gebruiken we simpel weg het volgende comma
        docker-compose down
 
 De data blijft behouden door het gebruik van volumes die buiten de levensduur van de container bestaan.
+
 Volgende afbeelding toont aan dat we het succesvol hebben afgesloten.
 
 ![image](https://github.com/Jorik2004/project/assets/147053955/b7bde10b-61f9-4131-8066-8516d41484e9)
