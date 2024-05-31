@@ -1,2 +1,1 @@
-
-rth
+# Welkom op mijn Github Wiki
