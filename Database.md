@@ -43,7 +43,7 @@ Je zou nu het volgende moeten zien:
 
 ![image](https://github.com/Jorik2004/project/assets/147053955/e0b1f003-5373-4248-9f61-57bec1bf0b78)
 
-Nu gaan we onze aangemaakte map openen in visual studio en maken een file aan met de naam docker-compose.yml.
+Nu gaan we onze aangemaakte map openen in visual studio openen en maken een file aan met de naam docker-compose.yml.
 In deze file zetten we de volgende code: 
 
        version: '3.8'
