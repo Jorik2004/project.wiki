@@ -99,3 +99,13 @@ In MongoDB maak je collecties in plaats van tabellen. Met het volgende commando 
        use mydatabase
        db.createCollection("mycollection")
 
+### Stap 7: Backups maken
+Gebruik het mongodump commando om een backup van je database te maken:
+
+       docker exec -it my-mongo mongodump --out /data/db/backup
+
+Om de backup buiten de container op te slaan, kopieer je de bestanden naar je host machine:
+
+       docker cp my-mongo:/data/db/backup /path/to/backup/location
+
+### Stap 8:
