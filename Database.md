@@ -33,6 +33,7 @@ We gaan een map aanmaken via onze terminal of via Powershell windows met het vol
 
 Via het cd commando zorgen we ervoor dat we in deze map werken.
 
-### Stap 2: 
-![image](https://github.com/Jorik2004/project/assets/147053955/25447af6-6d79-4251-beeb-7d2cfbcaa91e)
+### Stap 2: Aanmaken `docker-compose.yml`
+Je zou nu het volgende moeten zien:
+![image](https://github.com/Jorik2004/project/assets/147053955/9c3e2abf-3610-41bd-bb26-866346c6d95e)
 
