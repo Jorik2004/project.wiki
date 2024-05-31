@@ -58,10 +58,19 @@ In deze file zetten we de volgende code:
        volumes:
          mongo_data:
 
-### Stap 3. MongoDB opstarten en afsluiten 
+### Stap 3: MongoDB opstarten
 Zorg dat je in de terminal nogsteeds in onze map zit waar we in werken en waar onze file van docker-compose.yml inzit.
 We gaan nu de MongoDB opstarten met het volgende commando:
 
        docker-compose up -d
 
 Dit zal MongoDB starten in een Docker-container.
+
+### Stap 4: MongoDB afsluiten
+Als u de MongoDB zou willen afsluiten gebruiken we simpel weg het volgende commando:
+
+       docker-compose down
+
+De data blijft behouden door het gebruik van volumes die buiten de levensduur van de container bestaan.
+
+### Stap 5: Toegang tot MongoDB
