@@ -70,7 +70,7 @@ We gaan nu de MongoDB opstarten met het volgende commando:
        docker-compose up -d
 
 Dit zal MongoDB starten in een Docker-container.
-
+Je terminal moet het volgende geven:
 ![image](https://github.com/Jorik2004/project/assets/147053955/7b010e09-15e0-410c-a27a-aed6aaa3d0e6)
 
 
