@@ -27,8 +27,10 @@ De MongoDB werd ontwikkeld en uitgegeven door 10gen, dat na een tijdje werd hern
 ## Opzetten van een MongoDB 
 ### Stap 1: Map aanmaken
 We gaan een map aanmaken via onze terminal of via Powershell windows met het volgende commando:
+
        mkdir my-mongo-project
        cd my-mongo-project
+
 Via het cd commando zorgen we ervoor dat we in deze map werken.
 
 ### Stap 2: 
