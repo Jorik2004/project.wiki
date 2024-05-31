@@ -79,3 +79,15 @@ Als u de MongoDB zou willen afsluiten gebruiken we simpel weg het volgende comma
 De data blijft behouden door het gebruik van volumes die buiten de levensduur van de container bestaan.
 
 ### Stap 5: Toegang tot MongoDB
+Je kunt de MongoDB shell gebruiken om toegang te krijgen tot je MongoDB instance:
+
+       docker exec -it my-mongo mongo
+
+Dit opent de MongoDB shell waar je commando's kunt uitvoeren om de database te beheren.
+
+### Stap 6: Een tabel aanmaken
+In MongoDB maak je collecties in plaats van tabellen. Met het volgende commando maak je een nieuwe collectie:
+
+       use mydatabase
+       db.createCollection("mycollection")
+
