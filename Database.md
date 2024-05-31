@@ -1,6 +1,8 @@
 ## Inleiding MongoDB
 ### Wat is MongoDB?
 **MongoDB** is een documentgeoriënteerd databaseprogramma dat op meerdere platforms werkt, waarvan de sourcecode beschikbaar is en dat onder de **NoSQL-databases** valt. Het maakt gebruik van JSON-achtige documenten met optionele schema's en het wordt ontwikkeld door MongoDB.
+![image](https://github.com/Jorik2004/project/assets/147053955/6418b8b1-626f-4f47-bffc-b1c0957ac617)
+
 
 ### Wat is NOSQL?
 Naar NoSQL-databases wordt afwisselend verwezen met 'niet-relationeel', 'NoSQL-databases' of 'niet-SQL' om aan te geven dat deze zeer grote volumes met snel veranderende, ongestructureerde gegevens kunnen verwerken op andere manieren dan een relationele database (SQL) met rijen en tabellen doet. De belangrijkste categorieën van NoSQL-databases zijn:
