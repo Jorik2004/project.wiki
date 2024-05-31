@@ -108,4 +108,8 @@ Om de backup buiten de container op te slaan, kopieer je de bestanden naar je ho
 
        docker cp my-mongo:/data/db/backup /path/to/backup/location
 
-### Stap 8:
+### Stap 8: Herstellen van backups
+Gebruik het mongorestore commando om een backup terug te zetten:
+
+       docker exec -it my-mongo mongorestore /data/db/backup
+
